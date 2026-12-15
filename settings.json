@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "AestheticBoys.aternos.me,
+    "ip": "AestheticBoys.aternos.me",
     "port": 42659,
     "version": "1.20.1",
     "try-creative": false
